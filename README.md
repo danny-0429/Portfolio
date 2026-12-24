@@ -7,7 +7,6 @@
 |---|---|
 | [monte-carlo-sim](https://github.com/danny-0429/monte-carlo-sim) | NumPy 向量化蒙地卡羅模擬，20 萬條路徑約 2 秒，比純 Python 迴圈快約 24 倍 |
 | [tenhou-log-analysis](https://github.com/danny-0429/tenhou-log-analysis) | 解析 1,696 場天鳳牌譜，附瀏覽器版牌譜檢討工具 |
-| [retirement-sim](https://github.com/danny-0429/retirement-sim) | 退休提領蒙地卡羅模擬，附[線上試算器](https://danny-0429.github.io/retirement-sim/) |
 
 以下是大學期間的遊戲開發專案。
 
