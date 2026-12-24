@@ -30,7 +30,7 @@
 
 ## 技術能力
 - Unity 串接 Google 試算表，同步所有玩家的名稱與分數排行榜
-- 以 Xcode 編譯 Unity 專案，完成 App Store 上架全流程（開發者帳號、憑證與簽章）
+- 以 Xcode 編譯 Unity 專案，曾申請 App Store 開發者帳號
 - Compute Shader、Fragment Shader
 - Python：神經網路、爬蟲、輸入自動化
 - 參與單元測試與整合測試；使用 Git 版本控制
