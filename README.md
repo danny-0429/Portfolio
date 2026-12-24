@@ -6,7 +6,7 @@
 | 專案 | 內容 |
 |---|---|
 | [monte-carlo-sim](https://github.com/danny-0429/monte-carlo-sim) | NumPy 向量化蒙地卡羅模擬，20 萬條路徑約 2 秒，比純 Python 迴圈快約 24 倍 |
-| [tenhou-log-analysis](https://github.com/danny-0429/tenhou-log-analysis) | 解析 1,696 場天鳳牌譜，附瀏覽器版牌譜檢討工具 |
+| [tenhou-log-analysis](https://github.com/danny-0429/tenhou-log-analysis) | 解析同一位玩家的 1,696 場天鳳牌譜，附瀏覽器版牌譜檢討工具 |
 
 ## 戰棋策略 SLG（4 人團隊，負責底層框架）
 - 將遊戲狀態機、戰鬥邏輯與畫面元件分離，以統一 API 讓組員各自擴充動畫、場景與角色屬性，減少平行開發的溝通成本
